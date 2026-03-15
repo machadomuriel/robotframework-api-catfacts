@@ -1,0 +1,23 @@
+# Robot Framework logs and reports
+log/
+log.html
+report.html
+output.xml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
